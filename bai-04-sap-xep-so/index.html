@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 4 – Sắp xếp dãy số</title>
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+    <h1>Sắp xếp dãy số</h1>
+    <p>
+        <label for="numbers">Dãy số (cách nhau bằng dấu phẩy):</label>
+        <input type="text" id="numbers" size="40" value="33, 4, 1111, 222">
+    </p>
+    <p>
+        <label for="mode">Cách xử lý:</label>
+        <select id="mode">
+            <option value="default">sort() mặc định</option>
+            <option value="asc">Tăng dần</option>
+            <option value="desc">Giảm dần</option>
+            <option value="reverse">Đảo ngược thứ tự nhập</option>
+        </select>
+        <button type="button" id="btn-run">Thực hiện</button>
+    </p>
+    <pre id="result"></pre>
+</body>
+
+</html>
