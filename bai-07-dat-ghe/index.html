@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 7 – Đặt ghế rạp chiếu phim</title>
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+    <h1>Đặt ghế rạp chiếu phim</h1>
+    <p>
+        <label for="row">Hàng:</label>
+        <select id="row">
+            <option value="0">A</option>
+            <option value="1">B</option>
+            <option value="2">C</option>
+            <option value="3">D</option>
+            <option value="4">E</option>
+        </select>
+        <label for="seat">Ghế số:</label>
+        <input type="number" id="seat" min="1" max="8">
+        <button type="button" id="btn-book">Đặt ghế</button>
+        <button type="button" id="btn-cancel">Huỷ ghế</button>
+    </p>
+    <p>
+        <button type="button" id="btn-reset">Đặt lại</button>
+        <button type="button" id="btn-random">Khởi tạo ngẫu nhiên</button>
+    </p>
+    <pre id="result"></pre>
+</body>
+
+</html>
